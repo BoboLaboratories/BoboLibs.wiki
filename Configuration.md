@@ -1,6 +1,8 @@
 BoboLibs configuration library is a powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨.
 
-It can be used in both simple and complex projects, thanks to its flexible way of managing multiple configuration files.
+
+It can be used in both simple and complex projects, thanks to its flexible way of managing multiple configuration files.  
+<br>
 
 ### Simple usage
   ```java
@@ -12,6 +14,8 @@ It can be used in both simple and complex projects, thanks to its flexible way o
   
   String data = config.getString("my.data");
   ```
+
+<br>
 
 ### Full fledged usage
 
@@ -35,21 +39,26 @@ Describe the configuration files you need by declaring enum fields marked with `
   }
   ```
 
-Then proceed by creating a `ConfigurationManager` which will load the files according to the provided enum.  
+<br>
 
+Then proceed by creating a `ConfigurationManager` which will load the files according to the provided enum.  
 
 ```java
 ConfigurationManger<Configs> configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
 configurationManager.onEnable();
 ```
 
-The newly create manager can now be used to retrieve single configuration objects and can be used as normal.
+<br>
+
+The newly create manager can now be used to retrieve single configuration objects and can be used as normal.  
 
 ```java
 Configuration config = configurationManager.configuration(Configs.GUI);
 String guiTitle = config.getString("gui.title");
 int guiSize = config.getInt("gui.size");
 ```
+
+<br>
 
 ### Example usage within a Spigot plugin
 
