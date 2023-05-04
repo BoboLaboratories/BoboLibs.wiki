@@ -1,23 +1,24 @@
 BoboLibs configuration library is a powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨.
 
 It can be used in both simple and complex projects, thanks to its flexible way of managing multiple configuration files.
-<details open>
-  <summary>It can be as simple as</summary>
 
+### Simple usage
   ```java
   Configuration config = ConfigurationBuilder
       .fromFile(getDataFolder(), "config.yml")
       .saveDefaultFromResource("dir/config.yml") // Optional
       .autoSave(true)                            // Optional
       .build();
+  
+  String data = config.getString("my.data");
   ```
-</details>
 
-<details open>
-  <summary>or as complex as</summary>
+### Full fledged usage
+
+Describe the configuration files you need by declaring enum fields marked with `@Config` which accepts several options to meet your needs, find out more [here](TODO).
 
   ```java
-  public enum Configs {
+  public enum Configs implements ConfigurationDescription {
   
       @Config
       CONFIG,
@@ -33,19 +34,24 @@ It can be used in both simple and complex projects, thanks to its flexible way o
   
   }
   ```
-</details>
 
-where single configurations can be loaded and retrieved as follows
+Then proceed by creating a `ConfigurationManager` which will load the files according to the provided enum.  
+
 
 ```java
 ConfigurationManger<Configs> configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
 configurationManager.onEnable();
+```
 
+The newly create manager can now be used to retrieve single configuration objects and can be used as normal.
+
+```java
 Configuration config = configurationManager.configuration(Configs.GUI);
 String guiTitle = config.getString("gui.title");
 int guiSize = config.getInt("gui.size");
 ```
 
+### Example usage within a Spigot plugin
 
 ```java
 public final class MyPlugin extends JavaPlugin {
