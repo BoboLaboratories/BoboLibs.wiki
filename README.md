@@ -1,7 +1,16 @@
 # BoboLabs
-We're both Bobos, one is also Glowy and the other is a Stami.  
-We write code.  
-You use it.
+
+<big><pre>
+&nbsp;[**BoboLabs**](https://www.bobolabs.net)
+&nbsp;&nbsp;&nbsp;.add([**Glowy**]())
+&nbsp;&nbsp;&nbsp;.add([**Stami**]())
+&nbsp;&nbsp;&nbsp;.code()
+</pre></big>
+
+We're both Bobos, one is also a [Glowy](https://www.fabionebbia.com) and the other is a [Stami](https://stami.andrearaguso.com/).  
+We write code, you enjoy it :D
+
+<br>
 
 ## Configuration
 A powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨. 
