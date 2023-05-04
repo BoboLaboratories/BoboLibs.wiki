@@ -6,10 +6,10 @@ It can be used in both simple and complex projects, thanks to its flexible way o
 
 ## Main characteristic
 - finely tuned for *Minecraft* development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), but also compatible with any type of Java project
-- flexible and customizable usage in both simple and complex projects (see the examples below)
-- thread-safe (expecially useful for Folia projects due to its multithreaded nature)
-- easily handles multiple config files
-- reload and auto save support
+- _flexible_ and _customizable_ usage in both simple and complex projects (see the examples below)
+- _thread-safe_ (expecially useful for Folia projects due to its multithreaded nature)
+- easily handles _multiple_ config files
+- _reload_ and _auto save_ support
 
 ### Simple usage
   ```java
