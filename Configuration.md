@@ -57,7 +57,7 @@ configurationManager.onEnable();
 
 <br>
 
-The newly create manager can now be used to retrieve single configuration objects and can be used as normal.  
+The newly created manager can now be used to retrieve single configuration objects and can be used as normal.  
 
 ```java
 Configuration config = configurationManager.configuration(Configs.GUI);
