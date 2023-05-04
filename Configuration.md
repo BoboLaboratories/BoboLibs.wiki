@@ -1,8 +1,15 @@
-BoboLibs configuration library is a powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨.
+BoboLibs YAML configuration library is a powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨.
 
-
+Although the library in mainly intended for Minecraft plugin development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), it can even be used in any type of Java project.
 It can be used in both simple and complex projects, thanks to its flexible way of managing multiple configuration files.  
 <br>
+
+## Main characteristic
+- finely tuned for **Minecraft** development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), but also compatible with any type of Java project
+- flexible and customizable usage in both simple and complex projects (see the examples below)
+- thread-safe (expecially useful for Folia projects due to its multithreaded nature)
+- easily handles multiple config files
+- reload and auto save support
 
 ### Simple usage
   ```java
