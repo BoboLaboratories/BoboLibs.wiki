@@ -5,7 +5,7 @@ It can be used in both simple and complex projects, thanks to its flexible way o
 <br>
 
 ## Main characteristic
-- finely tuned for **Minecraft** development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), but also compatible with any type of Java project
+- finely tuned for *Minecraft* development (Bukkit, Spigot, Paper, Folia, Bungee, Velocity, etc.), but also compatible with any type of Java project
 - flexible and customizable usage in both simple and complex projects (see the examples below)
 - thread-safe (expecially useful for Folia projects due to its multithreaded nature)
 - easily handles multiple config files
