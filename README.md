@@ -1,24 +1,18 @@
-|        | Spigot/Paper | BungeeCord | Velocity | Vanilla Java | Folia|
-|--------|:------------:|:----------:|:--------:|:-----:|:------:|
-|[core]()|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|💡|
-|[config](https://github.com/BoboLaboratories/BoboLibs/wiki/Configuration)|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:**[*]()**|:heavy_check_mark:|💡|
-
-<br>
-<br>
-<br>
+# BoboLabs
+We're both Bobos, one is also Glowy and the other is a Stami.  
+We write code.  
+You use it.
 
 ## Configuration
-
+A powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨. 
 
  Spigot/Paper | BungeeCord | Velocity | Vanilla Java | Folia|
 :------------:|:----------:|:--------:|:-----:|:------:|
 :heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|:heavy_check_mark:|💡|
 
-
-<br>
-<br>
 <br>
 
+### Legend
 - :heavy_check_mark: full support
 - 💡 experimental
 - **[*]()** &nbsp;see usage notes
