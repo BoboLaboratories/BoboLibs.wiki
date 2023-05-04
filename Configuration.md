@@ -1,19 +1,74 @@
-BoboLibs' configuration library is a powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very professional.
+BoboLibs configuration library is a powerful and flexible cross-platform wrapper around [md_5 configuration library](https://github.com/SpigotMC/BungeeCord/) inspired by [SimplixStorage](https://github.com/Simplix-Softworks/SimplixStorage) which also provides reload and auto-save capabilities. Also very ✨professional✨.
+
+It can be used in both simple and complex projects, thanks to its flexible way of managing multiple configuration files.
+<details open>
+  <summary>It can be as simple as</summary>
+
+  ```java
+  Configuration config = ConfigurationBuilder
+      .fromFile(getDataFolder(), "config.yml")
+      .saveDefaultFromResource("dir/config.yml") // Optional
+      .autoSave(true)                            // Optional
+      .build();
+  ```
+</details>
+
+<details open>
+  <summary>or as complex as</summary>
+
+  ```java
+  public enum Configs {
+  
+      @Config
+      CONFIG,
+  
+      @Config(path = "configs/gui.yml")
+      GUI,
+  
+      @Config(path = "configs/users.yml", autoSave = true)
+      USER_DATA,
+      
+      @Config(path = "world.yml", defaultResource = "configs/world.yml", autoSave = true)
+      WORLD_SETTINGS
+  
+  }
+  ```
+</details>
+
+where single configurations can be loaded and retrieved as follows
 
 ```java
-Configuration config = ConfigurationBuilder
-    // Specifies configuration directory and filename
-    // same as .fromFile(new File(getDataFolder(), "config.yml"))
-    .fromFile(getDataFolder(), "config.yml")
-    // In case configuration is missing, saves the dafault one
-    // located in project resources at the specified path
-    .saveDefaultFromResource("config.yml")
-    // Sets whether auto save should be enabled (default: false)
-    // If enabled, any change is immediately persisted to disk
-    // (.save() method needs to be called manually otherwise)
-    .autoSave(true)
-    // I feel like I need to put a comment here just to
-    // preserve appropriate symmetry but the effect of
-    // this method should be fairly obvious
-    .build();
+ConfigurationManger<Configs> configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
+configurationManager.onEnable();
+
+Configuration config = configurationManager.configuration(Configs.GUI);
+String guiTitle = config.getString("gui.title");
+int guiSize = config.getInt("gui.size");
+```
+
+
+```java
+public final class MyPlugin extends JavaPlugin {
+
+    private ConfigurationManger<Configs> configurationManager;
+
+    @Override
+    public void onEnable() {
+        configurationManager = new ConfigurationManager<>(getDataFolder(), Configs.class);
+        configurationManger.onEnable();
+    }
+
+    @Override
+    public void onDisable() {
+        if (configurationManager != null) {
+            configurationManager.onDisable();
+            configurationManager = null;
+        }
+    }
+
+    public @NotNull Configuration getConfiguration(@NotNull Configs config) {
+        return configurationManager.configuration(config);
+    }
+
+}
 ```
