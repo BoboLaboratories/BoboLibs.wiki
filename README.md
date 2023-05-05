@@ -1,13 +1,16 @@
-# BoboLabs
+### BoboLabs
 
-We're both Bobos, one is also a [Glowy](https://www.fabionebbia.com) and the other is a [Stami](https://stami.andrearaguso.com/).  
-We write code, you enjoy it :D  
+We write code, you enjoy it :D
+
+
 
 <big><pre>
-&nbsp;[**BoboLabs**](https://www.bobolabs.net)
-&nbsp;&nbsp;&nbsp;.add([**Glowy**]())
-&nbsp;&nbsp;&nbsp;.add([**Stami**]())
-&nbsp;&nbsp;&nbsp;.code()
+    &nbsp;wonders =&nbsp;[**BoboLabs**](https://www.bobolabs.net)
+    &nbsp;&nbsp;&nbsp;.add([**glowy**](https://www.fabionebbia.com))
+    &nbsp;&nbsp;&nbsp;.add([**stami**](https://stami.andrearaguso.com/))
+    &nbsp;&nbsp;&nbsp;.code();
+    &nbsp;
+    &nbsp;you.enjoy(wonders);
 </pre></big>
 
 <br>
