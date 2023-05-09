@@ -15,7 +15,7 @@ BoboLabs YAML configuration library is a powerful and flexible cross-platform wr
   ```java
   Configuration config = ConfigurationBuilder
       .fromFile(getDataFolder(), "config.yml")
-      .saveDefaultFromResource("dir/config.yml") // Optional
+      .setDefaultResource("dir/config.yml") // Optional
       .autoSave(true)                            // Optional
       .build();
   
